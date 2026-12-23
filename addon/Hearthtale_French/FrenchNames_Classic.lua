@@ -36654,7 +36654,7 @@ function ns.frenchNames()
 [19182]={ "Bon de la foire de Sombrelune", "m", lc = true },
 [19183]={ "Sable de sablier", "m", lc = true },
 [19184]={ "3800 Test 2h Axe 63 blue", "m" },
-[19185]={ "2100 Test 2h Axe 63 blue", "m", lc = true },
+[19185]={ "2100 Test 2h Axe 63 blue", "m" },
 [19186]={ "2700 Test 2h Axe 63 blue", "m", lc = true },
 [19187]={ "3200 Test 2h Axe 63 blue", "m" },
 [19188]={ "2200 Test 2h Axe 63 blue", "m" },
